@@ -1,4 +1,4 @@
-INSERT INTO rh_lotacao
+INSERT INTO org_lotacao
 (cod_lotacao, nome, sigla, descricao, lotacao_sigirh, situacao, cod_municipio, cod_lotacao_pai, cod_servidor_titular)
 VALUES
 (1,'PRESIDENCIA','PRES',NULL,'001130300000000',1,1,NULL,1),
